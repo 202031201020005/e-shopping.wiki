@@ -23,4 +23,4 @@ This is our agile project , our group is 13
 
 #Meeting reports
 
-#Gant chart[Gant chart](https://ufile.io/0awrecgv)
+#Gantt chart[Gant chart](https://ufile.io/0awrecgv)
