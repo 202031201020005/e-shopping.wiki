@@ -28,6 +28,7 @@ This is our agile project , our group is 13
 
 # Risk register
 [Risk register](https://github.com/202031201020005/e-shopping)
+[Risk register](https://github.com/202031201020005/e-shopping/blob/main/Test(1).docx)
 
 
 | **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
@@ -46,5 +47,5 @@ Table 1: Risk register Sample
 
 Reference: Excelonist (n.d.) _PM template_. htttp://www.Excelonist.com.
 
-[Test](https://github.com/202031201020005/e-shopping/blob/main/Test(1).docx)
+
 
