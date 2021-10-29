@@ -25,7 +25,7 @@ This is our agile project , our group is 13
 
 #Gantt chart[Gant chart](https://ufile.io/0awrecgv)
 
-#risk register[Risk register](https://ufile.io/0awrecgv) 
+#risk register[Risk register](https://github.com/202031201020005/e-shopping)
 
 
 | **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
