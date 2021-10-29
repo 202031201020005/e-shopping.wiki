@@ -23,9 +23,11 @@ This is our agile project , our group is 13
 
 #Meeting reports
 
-#Gantt chart[Gant chart](https://ufile.io/0awrecgv)
+# Gantt chart
+[Gant chart](https://ufile.io/0awrecgv)
 
-#risk register[Risk register](https://github.com/202031201020005/e-shopping)
+# Risk register
+[Risk register](https://github.com/202031201020005/e-shopping)
 
 
 | **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
